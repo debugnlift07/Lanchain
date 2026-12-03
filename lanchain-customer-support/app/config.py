@@ -14,3 +14,6 @@ azure_openai_api_version = os.getenv(
 azure_openai_embedding_deployment = os.getenv(
     "AZURE_OPENAI_EMBEDDING_DEPLOYMENT"
 )
+langchain_tracing_v2 = os.getenv("LANGCHAIN_TRACING_V2")
+langchain_api_key = os.getenv("LANGCHAIN_API_KEY")
+langchain_project = os.getenv("LANGCHAIN_PROJECT")
